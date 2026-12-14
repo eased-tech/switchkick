@@ -35,7 +35,7 @@
     "prepack": "node ../../scripts/prepack.mjs --readme"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.5",
+    "@hono/node-server": "^2.1.11",
     "@switchkick/core": "workspace:*",
     "@switchkick/jev": "workspace:*",
     "hono": "^4.13.13",
